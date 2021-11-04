@@ -18,8 +18,8 @@ Note that
 
 
 ## How to start
-Step 1: Plugin SD card into the VM</br>
-Step 2: Copy the RPI inspector code (main.py and generatepdf.py) into the VM</br>
+Step 1: Plugin SD card into the VM  
+Step 2: Copy the RPI inspector code (main.py and generatepdf.py) into the VM  
 Step 3: Run the RPI Inspector (main.py)
 - Option 1
     - Disk imaging
