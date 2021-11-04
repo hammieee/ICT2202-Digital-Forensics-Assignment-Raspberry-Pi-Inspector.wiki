@@ -1,9 +1,9 @@
 # RPI Inspector
-<img src="images/logo.png" width="100"/>
+<img src="https://github.com/hammieee/ICT2202-Assignment1-RPIInspector/blob/main/images/logo.png" width="100"/>
 
 **A tool that image and extract logs from Raspberry Pi.**
 
-<img src="images/screenshot.png" />
+<img src="https://github.com/hammieee/ICT2202-Assignment1-RPIInspector/blob/main/images/screenshot.png" />
 
 ## Overview
 **RPI Inspector** is a tool that image and extract logs from Raspberry Pi, written in Python3 for Kali Linux or any Debian-based machine that offers security researchers to image a Raspberry Pi’s memory card and mount it to generate reports from the logs.
@@ -23,7 +23,5 @@ This is a project made by [Raina](https://github.com/rainyraina), [Shu Fen](http
 
 
 ## Installation & Documentation
-
-Learn more about using [wp3 on the official site!](https://wifipumpkin3.github.io)
 
 - [User Manual](https://github.com/hammieee/ICT2202-Assignment1-RPIInspector/wiki/User-Manual)
