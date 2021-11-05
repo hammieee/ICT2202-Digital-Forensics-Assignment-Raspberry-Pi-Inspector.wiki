@@ -31,6 +31,7 @@ In Linux VM, run the main.py with the command `python main.py`.
 
 You will see a few options available in the main menu of RPI Inspector. You may run the option from 1 to 4 for the whole imaging and report generating process. The details of running each option will be further described below.
 
+## How to use
 
 #### Option 1: Disk Imaging
 This option is for imaging the RPI SD card. 
